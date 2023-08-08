@@ -1,0 +1,3 @@
+# Welcome to the incomplete Quantumult X wiki!<br>欢迎来到不完整的 Quantumult X 使用说明！
+Coming soom ...<br>
+敬请期待...
